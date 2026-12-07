@@ -184,6 +184,7 @@ section [id] { scroll-margin-top: 72px; }
 section h4 { margin: 0 0 6px; }
 section h4 + ul { margin-top: 0; }
 .publications { margin-top: 0; }
+.job-note { color: #c62828; font-weight: 600; }
 
 /* ---------- Dark mode ---------- */
 @media (prefers-color-scheme: dark) {
@@ -199,4 +200,5 @@ section h4 + ul { margin-top: 0; }
   html[data-auto-dark] .cats-page section > p:first-of-type em { color: #9a9ba3; }
   html[data-auto-dark] .cat-tile { background: #2a2c38; }
   html[data-auto-dark] .visitor-map-placeholder { border-color: #44465a; color: #9a9ba3; }
+  html[data-auto-dark] .job-note { color: #ff6b6b; }
 }
