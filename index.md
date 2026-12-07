@@ -32,7 +32,7 @@ Haoran's current research focuses on Machine Unlearning and AI Safety, going bey
 
 #### Teaching Assistant
 
-- Purdue University: Deep Learning, Machine Learning, Data Mining, Numerical Methods
+- Purdue University: Deep Learning, Machine Learning, Numerical Methods
 - University of Pennsylvania: Computer Vision
 
 ## Misc.
