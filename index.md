@@ -11,9 +11,8 @@ visitor_map: true
 
 ## Welcome
 
-<p class="job-note">Haoran is looking for Summer 2027 research internships.</p>
-
-Haoran Tang is a third-year PhD student at Purdue CS, advised by Prof. [Rajiv Khanna](https://rjvak7.github.io/). He received his MS in Robotics from University of Pennsylvania and BS in Computer Engineering from University of Illinois Urbana-Champaign. Haoran was born and raised in Chongqing, China, a metropolis built on mountains and rivers.
+Haoran Tang is a third-year PhD student at Purdue CS, advised by Prof. [Rajiv Khanna](https://rjvak7.github.io/). He received his MS in Robotics from University of Pennsylvania and BS in Computer Engineering from University of Illinois Urbana-Champaign. Haoran was born and raised in Chongqing, China, a metropolis built on mountains and rivers.<br>
+<span class="job-note">Haoran is looking for Summer 2027 research internships.</span>
 
 ## Research Interests
 
