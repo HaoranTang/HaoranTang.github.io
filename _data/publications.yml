@@ -11,6 +11,16 @@
 
 main:
 
+  - title: "Unmerge: Efficient Machine Unlearning via Task Arithmetic"
+    authors: <strong>Haoran Tang</strong>, Andrew Tan, Rajiv Khanna
+    conference_short: ICLR
+    conference: International Conference on Learning Representations (ICLR), 2027.
+    pdf: https://arxiv.org/abs/2609.38895
+    website: https://arxiv.org/abs/2609.38895
+    code: https://haorantang.github.io/
+    bibtex: https://arxiv.org/abs/2609.38895
+    image: ./assets/img/pubs/unmerge.png
+
   - title: "Contrastive Representation Shaping for LLM Unlearning"
     authors: <strong>Haoran Tang</strong>, Rajiv Khanna
     conference_short: NeurIPS
@@ -40,16 +50,6 @@ main:
     code: https://github.com/HaoranTang/Contrastive-Spatial-Inductive-Bias
     bibtex: https://ieeexplore.ieee.org/abstract/document/10378469
     image: ./assets/img/pubs/iccv23_12268.png
-
-  - title: "Unmerge: Efficient Machine Unlearning via Task Arithmetic"
-    authors: <strong>Haoran Tang</strong>, Andrew Tan, Rajiv Khanna
-    conference_short: arXiv
-    conference: arXiv, 2026.
-    pdf: https://arxiv.org/abs/2609.38895
-    website: https://arxiv.org/abs/2609.38895
-    code: https://haorantang.github.io/
-    bibtex: https://arxiv.org/abs/2609.38895
-    image: ./assets/img/pubs/unmerge.png
 
   - title: "Unlearning Deceptive Behaviors in LLMs with Contrastive Forget Sets"
     authors: <strong>Haoran Tang</strong>, Rajiv Khanna
